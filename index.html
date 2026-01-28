@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Choose Your App</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      background: #0f0f0f;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      padding: 15px;
+      font-size: 22px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 15px;
+    }
+
+    .app {
+      background: #1c1c1c;
+      border-radius: 16px;
+      padding: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .app:hover {
+      transform: scale(1.05);
+      background: #262626;
+    }
+
+    .app img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .footer {
+      padding: 12px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Select Your App</h1>
+
+<div class="grid">
+
+  <!-- APP 1 -->
+  <div class="app" onclick="openApp('https://play.google.com/work/apps/details?id=com.freerobux.bonusrbxx.robuxtracker&hl=en_IN')">
+    <img src="rbx_7.webp">
+  </div>
+
+  <!-- APP 2 -->
+  <div class="app" onclick="openApp('https://play.google.com/work/apps/details?id=rbx.calc.freerobux.rbux.counter&hl=en_IN')">
+    <img src="rbx_8.webp">
+  </div>
+
+  <!-- APP 3 -->
+  <div class="app" onclick="openApp('https://play.google.com/work/apps/details?id=com.robuxcounter.rbxdaily.rblxconverter.rbxscratch&hl=en_IN')">
+    <img src="rbx_12.webp">
+  </div>
+
+  <!-- APP 4 -->
+  <div class="app" onclick="openApp('https://play.google.com/work/apps/details?id=com.get.rbx.counter.blckst.rbxconvert.robox.calc&hl=en_IN')">
+    <img src="rbx_13.webp">
+  </div>
+
+  <!-- APP 5 -->
+  <div class="app" onclick="openApp('https://play.google.com/work/apps/details?id=com.getrobuxreward.robuxrbxget&hl=en_IN')">
+    <img src="rbx_14.webp">
+  </div>
+
+  <!-- APP 6 -->
+  <div class="app" onclick="openApp('https://play.google.com/work/apps/details?id=com.rblx.cal.rbx.rbxlcounter&hl=en_IN')">
+    <img src="rbx_16.webp">
+  </div>
+
+</div>
+
+<div class="footer">
+  Tap any app to install 🚀
+</div>
+
+<script>
+function openApp(url) {
+  window.location.href = url;
+}
+</script>
+
+</body>
+</html>
